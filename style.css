@@ -1,0 +1,259 @@
+/* Configuração geral da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    transition: 0.4s;
+}
+
+/* Menu */
+#topo {
+    background: linear-gradient(135deg, #2563eb, #111827);
+    color: white;
+    padding-bottom: 50px;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+.menu h1 {
+    font-size: 25px;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #93c5fd;
+}
+
+/* Banner */
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+    gap: 30px;
+}
+
+.texto-banner {
+    max-width: 600px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #bfdbfe;
+}
+
+.texto-banner h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.texto-banner p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.foto-banner img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+/* Botão interativo principal */
+#btnInterativo {
+    background-color: white;
+    color: #1f5eff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s
+}
+
+#btnInterativo:hover {
+    background-color: #00aaff;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #00aaff;
+}
+.secao {
+    padding: 60px 8%;
+}
+
+.secao h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+.secao p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.descricao-projetos {
+    margin-bottom: 25px;
+}
+
+/* Cards dos projetos */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 31%;
+    min-width: 250px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.card h3 {
+    margin: 12px 0 10px;
+    color: #111827;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.tag {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn-card {
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: none;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* Lista de habilidades */
+.lista-habilidades {
+    background-color: white;
+    padding: 25px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.lista-habilidades li {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+/* Links de contato */
+.links-contato {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.links-contato a {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.links-contato a:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+.modo-escuro {
+    background-color: #111827;
+    color: white;
+}
+
+.modo-escuro .secao h2 {
+    color: #38bdf8;
+}
+
+.modo-escuro .card {
+    background-color: #1f2937;
+    border: 1px solid #38bdf8;
+}
+
+.modo-escuro .card h3 {
+    color: #38bdf8;
+}
+
+.modo-escuro .tag {
+    background-color: #0f172a;
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+}
+
+.modo-escuro .lista-habilidades {
+    background-color: #1f2937;
+    border: 1px solid #38bdf8;
+}
+
+.modo-escuro .links-contato a,
+.modo-escuro .btn-card {
+    background-color: #38bdf8;
+    color: #111827;
+}
+
+
